@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html><head><meta name="GCD" content="YTk3ODQ3ZWZhN2I4NzZmMzBkNTEwYjJl89dcb7b1fc31229579a4d8e29130def0"/>
+<html><head><meta name="GCD" content="YTk3ODQ3ZWZhN2I4NzZmMzBkNTEwYjJl0cfcdfd69fb3c5baac8a8c55d2d261ab"/>
   <meta charset="utf-8">
   <meta name="generator" content="Google Web Designer 16.4.0.0711">
   <meta name="template" content="Banner 3.0.0">
@@ -155,6 +155,7 @@ set:function(a){this.g.height=a}},width:{configurable:!0,enumerable:!0,get:funct
         //DYNAMIC Calculations
         var userLatitude;
         var userLongitude;
+        var trackerName;
 
         let productName;
 
@@ -259,7 +260,8 @@ set:function(a){this.g.height=a}},width:{configurable:!0,enumerable:!0,get:funct
                 console.error("Error fetching data:", error);
                 console.log("Error fectching the Feed URL - Displaying Fallback");
                 charcuterie_platter.style.opacity = 1;
-                new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435926394;dc_trk_aid=628695786;dc_trk_cid=246222971;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
+                trackerName="fallback";
+               // new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435926394;dc_trk_aid=628695786;dc_trk_cid=246222971;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
                 vioohReady();
 
               });
@@ -275,7 +277,8 @@ set:function(a){this.g.height=a}},width:{configurable:!0,enumerable:!0,get:funct
               if (!matchingProducts || matchingProducts.length === 0) {
                 console.log("No products found for this Store ID - Displaying Fallback:", nearStoreID);
                 charcuterie_platter.style.opacity = 1;
-                new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435926394;dc_trk_aid=628695786;dc_trk_cid=246222971;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
+                trackerName="fallback";
+               // new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435926394;dc_trk_aid=628695786;dc_trk_cid=246222971;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
                 vioohReady();
                 return;
               }
@@ -289,7 +292,8 @@ set:function(a){this.g.height=a}},width:{configurable:!0,enumerable:!0,get:funct
               if (eligibleProducts.length === 0) {
                 console.log("No eligible products found - Displaying Fallback");
                 charcuterie_platter.style.opacity = 1;
-                new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435926394;dc_trk_aid=628695786;dc_trk_cid=246222971;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
+                trackerName="fallback";
+                //new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435926394;dc_trk_aid=628695786;dc_trk_cid=246222971;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
                 vioohReady();
                 return;
               }
@@ -328,24 +332,28 @@ set:function(a){this.g.height=a}},width:{configurable:!0,enumerable:!0,get:funct
                 }else{
                   cremant_ROL.style.opacity = 1;
                 }
-                new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435571784;dc_trk_aid=628695732;dc_trk_cid=246281596;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
+                 trackerName="cremant";
+               // new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435571784;dc_trk_aid=628695732;dc_trk_cid=246281596;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
 
               } else if (productName === "Collection Handcrafted Charcuterie and Cheese Platter") {
                 console.log('Collection Handcrafted Charcuterie and Cheese Platter : > ' + productName);
                 charcuterie_platter.style.opacity = 1;
-                new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435568766;dc_trk_aid=628540478;dc_trk_cid=246280765;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
+                trackerName="charcuterie_platter";
+               // new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435568766;dc_trk_aid=628540478;dc_trk_cid=246280765;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
 
               } else if (productName === "Suino Nero Selection Platter") {
                 console.log('Suino Nero Selection Platter : > ' + productName);
                 suino_nero_platter.style.opacity = 1;
-                new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435928074;dc_trk_aid=628877686;dc_trk_cid=246222932;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
+                trackerName="suino_nero_platter";
+               // new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435928074;dc_trk_aid=628877686;dc_trk_cid=246222932;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
 
               } 
               else {
                 console.log('ELSE : > ' + productName);
                 console.log("No matching product name found - showing fallback :", productName);
                 charcuterie_platter.style.opacity = 1;
-                new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435926394;dc_trk_aid=628695786;dc_trk_cid=246222971;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
+                trackerName="fallback";
+              //  new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435926394;dc_trk_aid=628695786;dc_trk_cid=246222971;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
               }
               vioohReady();
             }
@@ -369,7 +377,8 @@ set:function(a){this.g.height=a}},width:{configurable:!0,enumerable:!0,get:funct
           } else {
             console.log("Frame ID Details not found - Showing fallback");
             charcuterie_platter.style.opacity = 1;
-            new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435926394;dc_trk_aid=628695786;dc_trk_cid=246222971;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
+            trackerName="fallback";
+           // new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435926394;dc_trk_aid=628695786;dc_trk_cid=246222971;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
             vioohReady();
           }
         }
@@ -388,6 +397,29 @@ set:function(a){this.g.height=a}},width:{configurable:!0,enumerable:!0,get:funct
 
         function deg2rad(deg) {
           return deg * (Math.PI / 180);
+        }
+        
+        function fireTracker(trackerName) {
+          if (!trackerName) return;
+          switch (trackerName) {
+            case 'cremant':
+                  console.log(trackerName);
+                  new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435571784;dc_trk_aid=628695732;dc_trk_cid=246281596;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
+                  break;
+            case 'charcuterie_platter':
+                  console.log(trackerName);
+                  new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435568766;dc_trk_aid=628540478;dc_trk_cid=246280765;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
+                  break;
+            case 'suino_nero_platter':
+                  console.log(trackerName);
+                  new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435928074;dc_trk_aid=628877686;dc_trk_cid=246222932;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
+                  break;
+            case 'fallback':
+                  console.log(trackerName);
+                  new Image().src = "https://ad.doubleclick.net/ddm/trackimp/N815635.2402317BLIS/B34734569.435926394;dc_trk_aid=628695786;dc_trk_cid=246222971;ord=%n;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=${GDPR};gdpr_consent=${GDPR_CONSENT_755};ltd=;dc_tdv=1?";
+                  break;
+          }
+          
         }
 
         function calculateWalkingTime(distanceInKm, walkingSpeed = 5) {
@@ -416,6 +448,7 @@ set:function(a){this.g.height=a}},width:{configurable:!0,enumerable:!0,get:funct
           if (event.data.event === 'viooh.play') {
             console.log("viooh.play event received");
             triggerPlay();
+            fireTracker(trackerName);
           }
         }, false);
 
